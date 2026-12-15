@@ -1,4 +1,3 @@
-
 import path from "node:path";
 import { mkdir, unlink } from "node:fs/promises";
 import { createWriteStream } from "node:fs";
@@ -33,20 +32,11 @@ export default async function downloadVideo(url) {
     console.log("Video title:", title);
 
     // Three different file paths
-    videoPath = path.join(
-      downloadDir,
-      `${videoId}-video.mp4`,
-    );
+    videoPath = path.join(downloadDir, `${videoId}-video.mp4`);
 
-    audioPath = path.join(
-      downloadDir,
-      `${videoId}-audio.webm`,
-    );
+    audioPath = path.join(downloadDir, `${videoId}-audio.webm`);
 
-    finalPath = path.join(
-      downloadDir,
-      `${videoId}.mp4`,
-    );
+    finalPath = path.join(downloadDir, `${videoId}.mp4`);
 
     // Download video and audio simultaneously
     await Promise.all([
@@ -78,33 +68,33 @@ export default async function downloadVideo(url) {
     // Merge video and audio using FFmpeg
     await run(ffmpegPath, [
       "-y",
-      "-i", videoPath,
-      "-i", audioPath,
-      "-c:v", "copy",
-      "-c:a", "aac",
-      "-b:a", "192k",
-      "-movflags", "+faststart",
+      "-i",
+      videoPath,
+      "-i",
+      audioPath,
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "192k",
+      "-movflags",
+      "+faststart",
       finalPath,
     ]);
 
     console.log("Video and audio merged successfully");
 
-    return finalPath;
-
+    return { filePath: finalPath, title };
   } catch (error) {
     console.error("Download failed:", error.message);
     throw error;
-
   } finally {
     // Delete temporary files whether merging succeeds or fails
     const tempFiles = [videoPath, audioPath];
 
     await Promise.all(
-      tempFiles
-        .filter(Boolean)
-        .map((file) =>
-          unlink(file).catch(() => {}),
-        ),
+      tempFiles.filter(Boolean).map((file) => unlink(file).catch(() => {})),
     );
   }
 }

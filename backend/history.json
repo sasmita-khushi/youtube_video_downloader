@@ -1,0 +1,50 @@
+[
+  {
+    "videoId": "rS0IaAL4KvY",
+    "originalUrl": "https://www.youtube.com/shorts/rS0IaAL4KvY",
+    "thumbnailUrl": "https://img.youtube.com/vi/rS0IaAL4KvY/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/rS0IaAL4KvY.mp4",
+    "downloadedAt": "2026-12-14T05:51:48.120Z",
+    "title": "What is RAG? Retrieval-Augmented Generation in 3 Minutes | Explained for Beginners"
+  },
+  {
+    "videoId": "KQeUPoNYxyM",
+    "originalUrl": "https://www.youtube.com/shorts/KQeUPoNYxyM",
+    "thumbnailUrl": "https://img.youtube.com/vi/KQeUPoNYxyM/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/KQeUPoNYxyM.mp4",
+    "downloadedAt": "2026-12-13T06:54:28.792Z",
+    "title": "MCP vs API: What’s the Difference? | How MCP Works with APIs"
+  },
+  {
+    "videoId": "-XD9LKifxcU",
+    "originalUrl": "https://www.youtube.com/shorts/-XD9LKifxcU",
+    "thumbnailUrl": "https://img.youtube.com/vi/-XD9LKifxcU/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/-XD9LKifxcU.mp4",
+    "downloadedAt": "2026-12-13T06:38:33.743Z",
+    "title": "Shortened: Expressive, Emotionally Intelligent Voice AI | ElevenLabs Agents"
+  },
+  {
+    "videoId": "3dMrVKTfBqg",
+    "originalUrl": "https://www.youtube.com/shorts/3dMrVKTfBqg",
+    "thumbnailUrl": "https://img.youtube.com/vi/3dMrVKTfBqg/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/3dMrVKTfBqg.mp4",
+    "downloadedAt": "2026-12-13T06:38:20.860Z",
+    "title": "Too Much Comfort Gives You Shallow Roots (Antifragility)"
+  },
+  {
+    "videoId": "Upsq5FvZHQc",
+    "originalUrl": "https://www.youtube.com/shorts/Upsq5FvZHQc",
+    "thumbnailUrl": "https://img.youtube.com/vi/Upsq5FvZHQc/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/Upsq5FvZHQc.mp4",
+    "downloadedAt": "2026-12-13T06:38:11.455Z",
+    "title": "I've wanted to have this happen for a long time!"
+  },
+  {
+    "videoId": "lVWXZb_4tU8",
+    "originalUrl": "https://www.youtube.com/shorts/lVWXZb_4tU8",
+    "thumbnailUrl": "https://img.youtube.com/vi/lVWXZb_4tU8/maxresdefault.jpg",
+    "downloadUrl": "http://localhost:8080/downloads/lVWXZb_4tU8.mp4",
+    "downloadedAt": "2026-12-13T06:33:47.960Z",
+    "title": "Interview: How TCP, TLS and HTTP Actually Work Together"
+  }
+]
